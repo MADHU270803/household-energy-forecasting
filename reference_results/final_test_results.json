@@ -1,0 +1,136 @@
+{
+  "test_period": "2010-01-01 00:00:00 to 2010-11-26 21:00:00",
+  "hours_in_period": 7918,
+  "hours_scored": 7233,
+  "hours_dropped_unknown": 685,
+  "train_hours": 26528,
+  "mase_scale_kW": 0.6392056827537769,
+  "point_forecasts": {
+    "Naive: same hour yesterday": {
+      "MAE_kW": 0.5558130655247645,
+      "RMSE_kW": 0.821021501858672,
+      "MASE": 0.8695371153933634,
+      "improvement_vs_4wk_%": -13.307649378783836
+    },
+    "Naive: same hour last week": {
+      "MAE_kW": 0.5767170898424728,
+      "RMSE_kW": 0.8323410939477168,
+      "MASE": 0.902240241916975,
+      "improvement_vs_4wk_%": -17.569128651064325
+    },
+    "Average of same hour, last 4 weeks": {
+      "MAE_kW": 0.49053445956388986,
+      "RMSE_kW": 0.6758587742323352,
+      "MASE": 0.7674125446610658,
+      "improvement_vs_4wk_%": 0.0
+    },
+    "MODEL: median forecast": {
+      "MAE_kW": 0.42028828606696383,
+      "RMSE_kW": 0.612696548020027,
+      "MASE": 0.657516504321911,
+      "improvement_vs_4wk_%": 14.32033410239486
+    }
+  },
+  "intervals": {
+    "80%_band_coverage": 0.8145997511406056,
+    "80%_band_width_kW": 1.3787483374095053,
+    "95%_band_coverage": 0.9621180699571409,
+    "95%_band_width_kW": 2.157098329501984,
+    "share_below_quantile": {
+      "0.025": 0.014378542789990323,
+      "0.1": 0.08585649108253837,
+      "0.5": 0.4797456103967925,
+      "0.9": 0.9004562422231439,
+      "0.975": 0.9764966127471312
+    },
+    "pinball_loss": {
+      "0.025": 0.019566810630822922,
+      "0.1": 0.07187065908687645,
+      "0.5": 0.21014414303348192,
+      "0.9": 0.11488953549393346,
+      "0.975": 0.04400996865560024
+    }
+  },
+  "bootstrap_improvement_vs_4wk": {
+    "days": 312,
+    "improvement_%_low95": 11.633185427477988,
+    "improvement_%_high95": 17.17126401081594
+  },
+  "anomalies": {
+    "episodes_2h+": 44,
+    "episodes_per_30_days": 4.001010356150543,
+    "outside_%": 3.4604698156100024,
+    "top_episodes": [
+      {
+        "start": "2010-01-15 20:00:00",
+        "end": "2010-01-15 21:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 1.7060348308307733
+      },
+      {
+        "start": "2010-10-18 08:00:00",
+        "end": "2010-10-18 13:00:00",
+        "hours": 6,
+        "direction": "ABOVE",
+        "peak_excess_kW": 1.3631718285845134
+      },
+      {
+        "start": "2010-11-04 10:00:00",
+        "end": "2010-11-04 11:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 1.2408378969899623
+      },
+      {
+        "start": "2010-02-21 14:00:00",
+        "end": "2010-02-21 15:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 1.2367180347603486
+      },
+      {
+        "start": "2010-07-14 22:00:00",
+        "end": "2010-07-15 00:00:00",
+        "hours": 3,
+        "direction": "ABOVE",
+        "peak_excess_kW": 1.0491611555883442
+      },
+      {
+        "start": "2010-04-11 20:00:00",
+        "end": "2010-04-11 21:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 0.9640143256075131
+      },
+      {
+        "start": "2010-03-08 07:00:00",
+        "end": "2010-03-08 09:00:00",
+        "hours": 3,
+        "direction": "ABOVE",
+        "peak_excess_kW": 0.9375996019524404
+      },
+      {
+        "start": "2010-04-25 01:00:00",
+        "end": "2010-04-25 02:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 0.8788863151812671
+      },
+      {
+        "start": "2010-11-04 19:00:00",
+        "end": "2010-11-04 20:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 0.8713367922300952
+      },
+      {
+        "start": "2010-05-08 01:00:00",
+        "end": "2010-05-08 02:00:00",
+        "hours": 2,
+        "direction": "ABOVE",
+        "peak_excess_kW": 0.8681428083166123
+      }
+    ]
+  }
+}

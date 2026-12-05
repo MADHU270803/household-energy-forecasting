@@ -1,0 +1,6 @@
+data/
+hourly.csv
+artifacts/
+results/
+__pycache__/
+*.pyc
