@@ -129,6 +129,7 @@ python demo_predict.py 2010-06-26
 ```
 
 `final_test.py` refuses to run twice on purpose. The reference results from my own run are in `reference_results/`.
+
 Tested with Python 3.10.11 on Windows 11, using the library versions in requirements.txt.
 
 ## Files
@@ -144,6 +145,8 @@ Tested with Python 3.10.11 on Windows 11, using the library versions in requirem
 | `error_analysis.py` | where the model fails |
 | `predict.py`, `demo_predict.py` | forecast a chosen 2010 day |
 | `test_features.py`, `test_predict.py` | tests |
+| `eda.py` | exploratory graphs and summary table |
+| `check_lags.py` | hand check that lag features pick the right hours |
 
 ## Acknowledgement
 
