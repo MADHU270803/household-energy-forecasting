@@ -132,6 +132,8 @@ python demo_predict.py 2010-06-26
 
 Tested with Python 3.10.11 on Windows 11, using the library versions in requirements.txt.
 
+A fresh clone of this repository (Python 3.10.11, pinned versions) reproduced the reference results exactly.
+
 ## Files
 
 | File | Purpose |
